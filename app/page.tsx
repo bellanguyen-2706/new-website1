@@ -256,7 +256,8 @@ export default function HomePage() {
                     ].map((item, index) => (
                       <div key={index} className="text-center">
                         <div
-                          className={`w-full h-1 ${item.color} rounded-full mb-2`}
+                          className="w-full h-1 rounded-full mb-2"
+                          style={{ background: item.bar }}
                         />
                         <p className="text-lg font-semibold text-[#F8FAFC]">
                           {item.value}
